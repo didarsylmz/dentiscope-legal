@@ -1,6 +1,6 @@
 # Denstrument AI – Privacy Policy
 
-Last updated: 24 November 2026
+Last updated: 3 December 2026
 
 Denstrument AI (“Denstrument”, “we”, “our”, or “us”) respects your privacy and is committed to protecting your information. This Privacy Policy explains how Denstrument AI handles information when you use our mobile application and related services. Denstrument AI was previously named Dentiscope AI.
 
@@ -27,6 +27,7 @@ The limited information that is processed is described in the sections below.
 When you use the scan feature, the photo you take or select is reduced in size on your device and sent over an encrypted (HTTPS) connection to our server, where it is processed by an AI model to recognize the dental instrument.
 
 • Scan images are not used to identify users.  
+• Depending on your device settings, a photo can contain information such as where it was taken. We do not use this information, and it is deleted together with the image.  
 • Scan images are processed temporarily and deleted immediately after processing. They are not permanently stored on our servers.  
 • Scan images are not used for dataset collection or machine learning training.
 
@@ -74,15 +75,17 @@ Subscription status is managed through RevenueCat, which receives purchase and s
 
 Our server also uses this anonymous identifier to check your subscription with RevenueCat before it sends premium content or processes a scan. If RevenueCat cannot be reached for a short time, a subscription confirmed within the previous 24 hours is accepted, so that a brief outage does not interrupt access.
 
-**Terms confirmation.** Before a purchase, the app asks you to confirm the Terms of Use, including the Premium section. The version of the Terms and the time of your confirmation are stored as attributes of your anonymous subscription record at RevenueCat, so that we can show which Terms applied to your subscription.
+**Terms confirmation (from app version 1.3.0).** Before a purchase, the app asks you to confirm the Terms of Use, including the Premium section. The version of the Terms and the time of your confirmation are stored as attributes of your anonymous subscription record at RevenueCat, so that we can show which Terms applied to your subscription.
 
-**Content watermark.** Premium content shows a faint short code derived from a one-way hash of your anonymous identifier. It cannot be turned back into the identifier by others, and we use it only to find the source of leaked premium content.
+**Content watermark (from app version 1.3.0).** Premium content shows a faint short code derived from a one-way hash of your anonymous identifier. It cannot be turned back into the identifier by others, and we use it only to find the source of leaked premium content.
 
 ## 7. Analytics and Crash Reporting
 
 Denstrument AI uses Firebase Crashlytics to detect and fix crashes, and Firebase Analytics to understand which features are used.
 
 **Analytics only with your consent.** Firebase Analytics is turned off until you allow it. The first time you open the app, it asks whether you want to share usage data. If you decline, every feature keeps working the same. You can change your choice any time in Settings → Share usage data.
+
+**Apple Ads attribution (from app version 1.3.0, iOS only, only with your consent).** If you install the app on iPhone or iPad after tapping an ad in Apple's App Store search results and you allow usage data, the campaign attribution token Apple gives the app is sent to RevenueCat. RevenueCat uses it to tell us which ad campaign and search keyword led to the install and to any later subscription. This uses no advertising identifier (IDFA), involves no tracking across other companies' apps or websites, and is linked only to your anonymous app user identifier. 
 
 **Crash reports** are always sent, because they are needed to keep the app working.
 
@@ -94,7 +97,7 @@ These services may collect limited technical information, including:
 • Usage events, such as which screens are opened, quiz answers and whether premium content was loaded from the device or the server (Analytics, only with your consent)  
 • Crash diagnostics
 
-They do not include your name, e-mail address or location. This information is used solely for improving the application and maintaining service stability.
+This data does not include your name, e-mail address or precise location. Google may derive an approximate location, such as your country or city, from your IP address. This information is used solely for improving the application and maintaining service stability.
 
 ## 8. Ratings and App Updates
 
@@ -107,7 +110,7 @@ We rely on the following service providers to operate Denstrument AI. Each proce
 
 • Google (Firebase Analytics, Firebase Crashlytics, Firebase App Check, Google Play)  
 • Apple (App Store, App Attest)  
-• RevenueCat (subscription management)  
+• RevenueCat (subscription management and, on iOS with your consent, Apple Ads attribution)  
 • Render (hosting of our recognition server)
 
 These providers may process information in countries other than your own.
@@ -123,8 +126,8 @@ If you are in the European Economic Area (EEA) or the United Kingdom, the Genera
 **Legal bases.** We process personal data on these legal bases:
 
 • To provide the scan feature, your subscription and premium content: performance of a contract with you (Article 6(1)(b) GDPR).  
-• To protect the service against abuse and modified copies of the app (App Check, rate limits), to detect bulk copying or leaks of premium content (daily limit, hashed records, watermark), to keep a record of which Terms you accepted, and to find and fix crashes (Crashlytics): our legitimate interests in running a secure, working service and protecting our content (Article 6(1)(f) GDPR). We keep this processing limited and do not use it to identify you.  
-• Usage analytics (Firebase Analytics): your consent (Article 6(1)(a) GDPR), which you can withdraw at any time in Settings → Share usage data. Withdrawing consent does not affect processing that took place before.  
+• To protect the service against abuse and modified copies of the app (App Check, rate limits), to detect bulk copying or leaks of premium content (from app version 1.3.0: daily limit, hashed records, watermark), to keep a record of which Terms you accepted (from app version 1.3.0), and to find and fix crashes (Crashlytics): our legitimate interests in running a secure, working service and protecting our content (Article 6(1)(f) GDPR). We keep this processing limited and do not use it to identify you.  
+• Usage analytics (Firebase Analytics) and, on iOS, Apple Ads attribution (RevenueCat): your consent (Article 6(1)(a) GDPR), which you can withdraw at any time in Settings → Share usage data. Withdrawing consent does not affect processing that took place before.  
 • To answer your support requests: our legitimate interest in helping you, or steps you ask for before a contract (Article 6(1)(b) and (f) GDPR).
 
 **Your rights.** You have the right to:
@@ -181,7 +184,7 @@ Denstrument AI is designed to minimize data retention.
 • Scan images submitted for AI recognition are processed temporarily and are deleted immediately after processing. They are not permanently stored on our servers.  
 • Server and network logs are kept only for a limited period, as described in Section 4. Daily premium request counts are kept in memory and cleared every day.  
 • Premium content stored on your device is deleted after 30 days at the latest, or when your subscription ends.  
-• Your Terms confirmation is kept with your anonymous subscription record at RevenueCat for as long as that record exists.  
+• From app version 1.3.0, your Terms confirmation is kept with your anonymous subscription record at RevenueCat for as long as that record exists.  
 • Scan history, favorites, cached premium status, usage counters and application preferences are stored locally on your device.  
 • Analytics, crash reporting and subscription information may be retained by our service providers only for as long as necessary to provide their services, in accordance with their own privacy policies.
 

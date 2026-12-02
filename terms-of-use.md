@@ -1,6 +1,6 @@
 # Denstrument AI – Terms of Use
 
-Last updated: 24 November 2026
+Last updated: 3 December 2026
 
 Welcome to Denstrument AI. By accessing or using the Denstrument AI mobile application (“Denstrument AI”, “Denstrument”, “the App”, “we”, “our”, or “us”), you agree to be bound by these Terms of Use. Denstrument AI was previously named Dentiscope AI.
 
@@ -48,7 +48,7 @@ No portion of the application may be copied, reproduced, modified, redistributed
 
 ## 4. Premium Subscription and Premium Content
 
-Premium section version: 2026-11-23. Before you buy a subscription, the app asks you to confirm that you have read and accept these Terms, including this section. The version and the time of your confirmation are stored with your anonymous subscription record (see the Privacy Policy).
+Premium section version: 2026-11-23. From app version 1.3.0, before you buy a subscription, the app asks you to confirm that you have read and accept these Terms, including this section. The version and the time of your confirmation are stored with your anonymous subscription record (see the Privacy Policy).
 
 **4.1 Subscription and billing**
 
@@ -60,7 +60,7 @@ Subscription features, pricing and included content may change over time. Change
 
 From app version 1.3.0, premium content is downloaded from our server piece by piece as you open it, after your subscription is confirmed. The first time you open a piece you need an internet connection. Downloaded pieces are stored encrypted on your device so they also open offline, are refreshed from time to time and are deleted from your device when your subscription ends.
 
-Learning content opens in daily portions, for free and premium users alike, so that it can be studied step by step. To protect the content, the number of different premium pieces an account can download per day is limited; normal use does not reach this limit.
+Learning content opens in daily portions, for free and premium users alike, so that it can be studied step by step. From app version 1.3.0, to protect the content, the number of different premium pieces an account can download per day is limited; normal use does not reach this limit.
 
 **4.3 Personal licence**
 
@@ -82,7 +82,7 @@ Premium content, including instrument tips, comparison tables and quiz explanati
 To protect premium content, the app uses protection measures, including:
 
 • Screen protection on premium screens. On Android, screenshots and screen recordings of these screens are blocked by the operating system. On iOS, premium content is hidden while the screen is recorded, and screenshots may appear blank. These measures depend on the operating system and do not work on every device or in every situation.  
-• A faint code shown on premium content. It is derived from your anonymous subscription identifier (it does not contain your name or contact details) and helps us find the source of leaked copies.  
+• From app version 1.3.0, a faint code shown on premium content. It is derived from your anonymous subscription identifier (it does not contain your name or contact details) and helps us find the source of leaked copies.  
 • Technical checks on our server, such as the daily limit and records of unusual download volumes.
 
 **4.6 Misuse**

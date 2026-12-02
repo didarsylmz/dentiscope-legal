@@ -1,6 +1,6 @@
 # Denstrument AI – Kullanım Şartları
 
-Son güncelleme: 24 Kasım 2026
+Son güncelleme: 3 Aralık 2026
 
 Denstrument AI'a hoş geldiniz. Denstrument AI mobil uygulamasına ("Denstrument AI", "Denstrument", "Uygulama", "biz") erişerek veya uygulamayı kullanarak bu Kullanım Şartları'nı kabul etmiş olursunuz. Denstrument AI'ın önceki adı Dentiscope AI'dır.
 
@@ -48,7 +48,7 @@ Uygulamanın hiçbir bölümü önceden yazılı izin alınmadan kopyalanamaz, �
 
 ## 4. Premium abonelik ve premium içerik
 
-Premium bölümü sürümü: 2026-11-23. Abonelik satın almadan önce uygulama, bu bölüm dahil Kullanım Şartları'nı okuyup kabul ettiğinizi onaylamanızı ister. Bu bölümün sürümü ve onay zamanınız, anonim abonelik kaydınızla birlikte saklanır (bkz. Gizlilik Politikası ve KVKK Aydınlatma Metni).
+Premium bölümü sürümü: 2026-11-23. Uygulamanın 1.3.0 sürümünden itibaren, abonelik satın almadan önce uygulama, bu bölüm dahil Kullanım Şartları'nı okuyup kabul ettiğinizi onaylamanızı ister. Bu bölümün sürümü ve onay zamanınız, anonim abonelik kaydınızla birlikte saklanır (bkz. Gizlilik Politikası ve KVKK Aydınlatma Metni).
 
 **4.1 Abonelik ve ödeme**
 
@@ -60,7 +60,7 @@ Abonelik özellikleri, fiyatı ve kapsadığı içerik zamanla değişebilir. De
 
 Uygulamanın 1.3.0 sürümünden itibaren premium içerik, aboneliğiniz doğrulandıktan sonra, siz açtıkça parça parça sunucumuzdan indirilir. Bir parçayı ilk kez açarken internet bağlantısı gerekir. İndirilen parçalar internetsiz de açılabilmesi için cihazınızda şifreli olarak saklanır, zaman zaman yenilenir ve aboneliğiniz sona erdiğinde cihazınızdan silinir.
 
-Öğrenme içeriği, adım adım çalışılabilmesi için ücretsiz ve premium kullanıcılara günlük bölümler halinde açılır. İçeriği korumak için bir hesabın bir günde indirebileceği farklı premium parça sayısı sınırlıdır; normal kullanımda bu sınıra ulaşılmaz.
+Öğrenme içeriği, adım adım çalışılabilmesi için ücretsiz ve premium kullanıcılara günlük bölümler halinde açılır. Uygulamanın 1.3.0 sürümünden itibaren, içeriği korumak için bir hesabın bir günde indirebileceği farklı premium parça sayısı sınırlıdır; normal kullanımda bu sınıra ulaşılmaz.
 
 **4.3 Kişisel lisans**
 
@@ -82,7 +82,7 @@ Alet ipuçları, karşılaştırma tabloları ve test açıklamaları dahil prem
 Premium içeriği korumak için uygulama şu önlemleri kullanır:
 
 • Premium ekranlarda ekran koruması. Android'de bu ekranların ekran görüntüsü ve ekran kaydı işletim sistemi tarafından engellenir. iOS'ta ekran kaydı sırasında premium içerik gizlenir ve ekran görüntüleri boş çıkabilir. Bu önlemler işletim sistemine bağlıdır ve her cihazda veya her durumda çalışmayabilir.  
-• Premium içerikte soluk bir kod. Bu kod anonim abonelik kimliğinizden türetilir (adınızı veya iletişim bilgilerinizi içermez) ve sızdırılan kopyaların kaynağını bulmamıza yardımcı olur.  
+• Uygulamanın 1.3.0 sürümünden itibaren premium içerikte soluk bir kod. Bu kod anonim abonelik kimliğinizden türetilir (adınızı veya iletişim bilgilerinizi içermez) ve sızdırılan kopyaların kaynağını bulmamıza yardımcı olur.  
 • Sunucumuzda günlük sınır ve olağan dışı indirme miktarlarının kaydı gibi teknik kontroller.
 
 **4.6 Kötüye kullanım**
