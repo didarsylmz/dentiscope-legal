@@ -1,6 +1,6 @@
 # Denstrument AI – Privacy Policy
 
-Last updated: 3 December 2026
+Last updated: 8 December 2026
 
 Denstrument AI (“Denstrument”, “we”, “our”, or “us”) respects your privacy and is committed to protecting your information. This Privacy Policy explains how Denstrument AI handles information when you use our mobile application and related services. Denstrument AI was previously named Dentiscope AI.
 
@@ -85,8 +85,6 @@ Denstrument AI uses Firebase Crashlytics to detect and fix crashes, and Firebase
 
 **Analytics only with your consent.** Firebase Analytics is turned off until you allow it. The first time you open the app, it asks whether you want to share usage data. If you decline, every feature keeps working the same. You can change your choice any time in Settings → Share usage data.
 
-**Apple Ads attribution (from app version 1.3.0, iOS only, only with your consent).** If you install the app on iPhone or iPad after tapping an ad in Apple's App Store search results and you allow usage data, the campaign attribution token Apple gives the app is sent to RevenueCat. RevenueCat uses it to tell us which ad campaign and search keyword led to the install and to any later subscription. This uses no advertising identifier (IDFA), involves no tracking across other companies' apps or websites, and is linked only to your anonymous app user identifier. 
-
 **Crash reports** are always sent, because they are needed to keep the app working.
 
 These services may collect limited technical information, including:
@@ -110,7 +108,7 @@ We rely on the following service providers to operate Denstrument AI. Each proce
 
 • Google (Firebase Analytics, Firebase Crashlytics, Firebase App Check, Google Play)  
 • Apple (App Store, App Attest)  
-• RevenueCat (subscription management and, on iOS with your consent, Apple Ads attribution)  
+• RevenueCat (subscription management)  
 • Render (hosting of our recognition server)
 
 These providers may process information in countries other than your own.
@@ -127,7 +125,7 @@ If you are in the European Economic Area (EEA) or the United Kingdom, the Genera
 
 • To provide the scan feature, your subscription and premium content: performance of a contract with you (Article 6(1)(b) GDPR).  
 • To protect the service against abuse and modified copies of the app (App Check, rate limits), to detect bulk copying or leaks of premium content (from app version 1.3.0: daily limit, hashed records, watermark), to keep a record of which Terms you accepted (from app version 1.3.0), and to find and fix crashes (Crashlytics): our legitimate interests in running a secure, working service and protecting our content (Article 6(1)(f) GDPR). We keep this processing limited and do not use it to identify you.  
-• Usage analytics (Firebase Analytics) and, on iOS, Apple Ads attribution (RevenueCat): your consent (Article 6(1)(a) GDPR), which you can withdraw at any time in Settings → Share usage data. Withdrawing consent does not affect processing that took place before.  
+• Usage analytics (Firebase Analytics): your consent (Article 6(1)(a) GDPR), which you can withdraw at any time in Settings → Share usage data. Withdrawing consent does not affect processing that took place before.  
 • To answer your support requests: our legitimate interest in helping you, or steps you ask for before a contract (Article 6(1)(b) and (f) GDPR).
 
 **Your rights.** You have the right to:
