@@ -1,6 +1,6 @@
 # Denstrument AI – Terms of Use
 
-Last updated: 3 December 2026
+Last updated: 7 December 2026
 
 Welcome to Denstrument AI. By accessing or using the Denstrument AI mobile application (“Denstrument AI”, “Denstrument”, “the App”, “we”, “our”, or “us”), you agree to be bound by these Terms of Use. Denstrument AI was previously named Dentiscope AI.
 
@@ -53,6 +53,8 @@ Premium section version: 2026-11-23. From app version 1.3.0, before you buy a su
 **4.1 Subscription and billing**
 
 Certain features require a premium subscription. Purchases, billing, renewals, cancellations and refunds are handled by Google Play or the Apple App Store under their own terms and refund rules. You can cancel at any time in your store account settings; access continues until the end of the paid period. Denstrument AI does not process or store payment card information.
+
+**Right of withdrawal.** Premium is a service performed electronically and made available as soon as you confirm the purchase. For users in Türkiye, there is therefore no right of withdrawal under Article 15(1)(ğ) of the Distance Contracts Regulation. If the law of your country gives you a right of withdrawal or a refund, you can use it through the app store. Refunds under the store's own rules are not affected.
 
 Subscription features, pricing and included content may change over time. Changes to the price of an active subscription are made through the app store, which informs you as its rules require.
 
