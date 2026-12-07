@@ -1,6 +1,6 @@
 # Denstrument AI – KVKK Aydınlatma Metni
 
-Son güncelleme: 3 Aralık 2026
+Son güncelleme: 7 Aralık 2026
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Denstrument AI mobil uygulamasını kullanırken kişisel verilerinizin nasıl işlendiği konusunda sizi bilgilendirmek için hazırlanmıştır. Denstrument AI'ın önceki adı Dentiscope AI'dır.
 
@@ -50,7 +50,7 @@ Hizmeti sunabilmek için aşağıdaki hizmet sağlayıcılarla, yalnızca ilgili
 • RevenueCat, Inc.: abonelik durumunun doğrulanması, Kullanım Şartları onay kaydının saklanması ve (iOS'ta, izin vermeniz hâlinde) Apple reklam kampanyası ölçümü.  
 • Render Services, Inc.: tanıma ve premium içerik sunucusunun barındırılması.
 
-Bu sağlayıcıların sunucuları Türkiye dışında (ağırlıklı olarak ABD ve Avrupa'da) bulunabilir. Bu nedenle verileriniz yurt dışına aktarılabilir. Yurt dışına aktarım, KVKK'nın 9. maddesinde öngörülen şartlara uygun olarak yapılır. Kullanım verisi ölçümü için verdiğiniz açık rıza, bu ölçüme ve Apple reklam ölçümüne ilişkin yurt dışı aktarımını da kapsar.
+Bu sağlayıcıların sunucuları Türkiye dışında (ağırlıklı olarak ABD ve Avrupa'da) bulunabilir. Bu nedenle verileriniz yurt dışına aktarılabilir. Bu aktarımlar KVKK'nın 9. maddesi kapsamındadır. Aktarımlarda dayanılan güvenceler hakkında bilgi almak için bize yazabilirsiniz.
 
 ## 6. Verilerin toplanma yöntemi
 
