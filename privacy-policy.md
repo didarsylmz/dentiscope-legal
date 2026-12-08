@@ -4,8 +4,6 @@ Last updated: 8 December 2026
 
 Denstrument AI (“Denstrument”, “we”, “our”, or “us”) respects your privacy and is committed to protecting your information. This Privacy Policy explains how Denstrument AI handles information when you use our mobile application and related services. Denstrument AI was previously named Dentiscope AI.
 
-By using Denstrument AI, you agree to the practices described in this Privacy Policy.
-
 ## 1. Information We Process
 
 Denstrument AI is designed to minimize personal data collection.
@@ -203,7 +201,7 @@ We may update this Privacy Policy from time to time.
 
 Updated versions will be reflected by the "Last updated" date shown at the top of this document.
 
-Continued use of the application after changes become effective constitutes acceptance of the updated policy.
+If we make significant changes, we will also let you know in the app before they take effect.
 
 ## 18. Contact
 

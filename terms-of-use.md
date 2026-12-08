@@ -2,7 +2,7 @@
 
 Last updated: 8 December 2026
 
-Welcome to Denstrument AI. By accessing or using the Denstrument AI mobile application (“Denstrument AI”, “Denstrument”, “the App”, “we”, “our”, or “us”), you agree to be bound by these Terms of Use. Denstrument AI was previously named Dentiscope AI.
+Welcome to Denstrument AI. These Terms of Use apply when you use the Denstrument AI mobile application (“Denstrument AI”, “Denstrument”, “the App”, “we”, “our”, or “us”). Before you buy Premium, the app asks you to confirm them. Denstrument AI was previously named Dentiscope AI.
 
 If you do not agree to these Terms, please do not use the application.
 
@@ -48,7 +48,7 @@ No portion of the application may be copied, reproduced, modified, redistributed
 
 ## 4. Premium Subscription and Premium Content
 
-Premium section version: 2026-11-23. From app version 1.3.0, before you buy a subscription, the app asks you to confirm that you have read and accept these Terms, including this section. The version and the time of your confirmation are stored with your anonymous subscription record (see the Privacy Policy).
+Premium section version: 2026-12-08. From app version 1.3.0, before you buy a subscription, the app asks you to confirm that you have read and accept these Terms, including this section. The version and the time of your confirmation are stored with your anonymous subscription record (see the Privacy Policy).
 
 **4.1 Subscription and billing**
 
@@ -99,7 +99,7 @@ Nothing in these Terms limits the rights you have as a consumer under the law th
 
 ## 5. Availability and Service Changes
 
-We may modify, suspend, limit, discontinue, or update parts of the application or related services at any time without prior notice.
+We may update, change or discontinue parts of the application. If a change significantly affects Premium features you have paid for, we will let you know in the app in advance where reasonably possible. Urgent changes needed for security or to comply with the law may take effect immediately.
 
 We do not guarantee uninterrupted availability, continuous access, or error-free operation.
 
@@ -134,9 +134,13 @@ We may revise or update these Terms of Use from time to time.
 
 Updated versions will become effective upon publication within the application or related services.
 
-Continued use of the application after updates constitutes acceptance of the revised Terms.
+If we make significant changes, we will let you know in the app before they take effect. If you do not agree, you can stop using the app and cancel your subscription in your store account settings.
 
-## 10. Contact
+## 10. Complaints and Disputes
+
+You can contact us first with any complaint. Consumers in Türkiye may take a dispute to the Consumer Arbitration Committee (Tüketici Hakem Heyeti), within the monetary limits set each year, or to the Consumer Court after first applying to mediation under Article 73/A of Law No. 6502. This does not affect the rights consumers in other countries have under their own law.
+
+## 11. Contact
 
 For support, legal inquiries, or questions regarding these Terms, you may contact:
 

@@ -2,7 +2,7 @@
 
 Son güncelleme: 8 Aralık 2026
 
-Denstrument AI'a hoş geldiniz. Denstrument AI mobil uygulamasına ("Denstrument AI", "Denstrument", "Uygulama", "biz") erişerek veya uygulamayı kullanarak bu Kullanım Şartları'nı kabul etmiş olursunuz. Denstrument AI'ın önceki adı Dentiscope AI'dır.
+Denstrument AI'a hoş geldiniz. Bu Kullanım Şartları, Denstrument AI mobil uygulamasını ("Denstrument AI", "Denstrument", "Uygulama", "biz") kullandığınızda geçerlidir. Premium satın almadan önce uygulama bu Şartları onaylamanızı ister. Denstrument AI'ın önceki adı Dentiscope AI'dır.
 
 Bu Şartları kabul etmiyorsanız lütfen uygulamayı kullanmayın.
 
@@ -48,7 +48,7 @@ Uygulamanın hiçbir bölümü önceden yazılı izin alınmadan kopyalanamaz, �
 
 ## 4. Premium abonelik ve premium içerik
 
-Premium bölümü sürümü: 2026-11-23. Uygulamanın 1.3.0 sürümünden itibaren, abonelik satın almadan önce uygulama, bu bölüm dahil Kullanım Şartları'nı okuyup kabul ettiğinizi onaylamanızı ister. Bu bölümün sürümü ve onay zamanınız, anonim abonelik kaydınızla birlikte saklanır (bkz. Gizlilik Politikası ve KVKK Aydınlatma Metni).
+Premium bölümü sürümü: 2026-12-08. Uygulamanın 1.3.0 sürümünden itibaren, abonelik satın almadan önce uygulama, bu bölüm dahil Kullanım Şartları'nı okuyup kabul ettiğinizi onaylamanızı ister. Bu bölümün sürümü ve onay zamanınız, anonim abonelik kaydınızla birlikte saklanır (bkz. Gizlilik Politikası ve KVKK Aydınlatma Metni).
 
 **4.1 Abonelik ve ödeme**
 
@@ -99,7 +99,7 @@ Bu Şartlardaki hiçbir hüküm, size uygulanan hukuk kapsamında tüketici olar
 
 ## 5. Hizmetin sürekliliği ve değişiklikler
 
-Uygulamanın veya ilgili hizmetlerin bölümlerini önceden bildirimde bulunmaksızın değiştirebilir, askıya alabilir, sınırlayabilir, sonlandırabilir veya güncelleyebiliriz.
+Uygulamanın bölümlerini güncelleyebilir, değiştirebilir veya sonlandırabiliriz. Bir değişiklik, ücretini ödediğiniz Premium özellikleri önemli ölçüde etkiliyorsa, makul olarak mümkün olduğu ölçüde sizi önceden uygulama içinde bilgilendiririz. Güvenlik veya hukuki zorunluluk nedeniyle gereken acil değişiklikler hemen yürürlüğe girebilir.
 
 Kesintisiz erişim veya hatasız çalışma garantisi vermiyoruz.
 
@@ -134,9 +134,13 @@ Bu Kullanım Şartları'nı zaman zaman güncelleyebiliriz.
 
 Güncellenen sürüm, uygulamada veya ilgili hizmetlerde yayımlandığı anda yürürlüğe girer.
 
-Güncellemeden sonra uygulamayı kullanmaya devam etmeniz, güncellenmiş Şartları kabul ettiğiniz anlamına gelir.
+Önemli değişiklikleri yürürlüğe girmeden önce uygulama içinde duyururuz. Kabul etmiyorsanız uygulamayı kullanmayı bırakabilir ve aboneliğinizi mağaza hesap ayarlarınızdan iptal edebilirsiniz.
 
-## 10. İletişim
+## 10. Şikâyet ve uyuşmazlıklar
+
+Şikâyetleriniz için önce bize yazabilirsiniz. Türkiye'deki tüketiciler uyuşmazlık hâlinde, her yıl belirlenen parasal sınırlar içinde Tüketici Hakem Heyeti'ne veya 6502 sayılı Kanun'un 73/A maddesi uyarınca önce arabulucuya başvurmak şartıyla Tüketici Mahkemesi'ne başvurabilir.
+
+## 11. İletişim
 
 Destek, hukuki sorular veya bu Şartlarla ilgili sorularınız için:
 
