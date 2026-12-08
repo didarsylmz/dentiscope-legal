@@ -1,6 +1,6 @@
 # Denstrument AI – Terms of Use
 
-Last updated: 7 December 2026
+Last updated: 8 December 2026
 
 Welcome to Denstrument AI. By accessing or using the Denstrument AI mobile application (“Denstrument AI”, “Denstrument”, “the App”, “we”, “our”, or “us”), you agree to be bound by these Terms of Use. Denstrument AI was previously named Dentiscope AI.
 
@@ -52,9 +52,9 @@ Premium section version: 2026-11-23. From app version 1.3.0, before you buy a su
 
 **4.1 Subscription and billing**
 
-Certain features require a premium subscription. Purchases, billing, renewals, cancellations and refunds are handled by Google Play or the Apple App Store under their own terms and refund rules. You can cancel at any time in your store account settings; access continues until the end of the paid period. Denstrument AI does not process or store payment card information.
+Certain features require a premium subscription. Purchases, billing, renewals, cancellations and refunds are handled by Google Play or the Apple App Store under their own terms and refund rules. You can cancel at any time in your store account settings; access continues until the end of the paid period. Denstrument AI does not process or store payment card information. This does not limit any rights you have under consumer law.
 
-**Right of withdrawal.** Premium is a service performed electronically and made available as soon as you confirm the purchase. For users in Türkiye, there is therefore no right of withdrawal under Article 15(1)(ğ) of the Distance Contracts Regulation. If the law of your country gives you a right of withdrawal or a refund, you can use it through the app store. Refunds under the store's own rules are not affected.
+**Right of withdrawal.** Premium is a service performed electronically and made available as soon as you confirm the purchase. For users in Türkiye, there is therefore no right of withdrawal under Article 15(1)(ğ) of the Distance Contracts Regulation. If the law of your country gives you a right of withdrawal or a refund, you can use it, for example by requesting a refund through the app store or by contacting us. Refunds under the store's own rules are not affected.
 
 Subscription features, pricing and included content may change over time. Changes to the price of an active subscription are made through the app store, which informs you as its rules require.
 
@@ -89,7 +89,7 @@ To protect premium content, the app uses protection measures, including:
 
 **4.6 Misuse**
 
-If we have reasonable grounds to believe that an account breaks Section 4.4 (for example bulk downloading or publishing premium content), we may limit or suspend that account's access to premium content and, where appropriate, take legal action. If you believe this was done in error, contact us at the address below and we will review it. Refunds are handled by the app store under its own rules.
+If we have reasonable grounds to believe that an account breaks Section 4.4 (for example bulk downloading or publishing premium content), we may limit or suspend that account's access to premium content and, where appropriate, take legal action. If you believe this was done in error, contact us at the address below and we will review it. Refunds are handled by the app store under its own rules; this does not limit your rights under consumer law.
 
 **4.7 Educational content**
 

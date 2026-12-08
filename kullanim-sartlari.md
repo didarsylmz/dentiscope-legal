@@ -1,6 +1,6 @@
 # Denstrument AI – Kullanım Şartları
 
-Son güncelleme: 7 Aralık 2026
+Son güncelleme: 8 Aralık 2026
 
 Denstrument AI'a hoş geldiniz. Denstrument AI mobil uygulamasına ("Denstrument AI", "Denstrument", "Uygulama", "biz") erişerek veya uygulamayı kullanarak bu Kullanım Şartları'nı kabul etmiş olursunuz. Denstrument AI'ın önceki adı Dentiscope AI'dır.
 
@@ -52,7 +52,7 @@ Premium bölümü sürümü: 2026-11-23. Uygulamanın 1.3.0 sürümünden itibar
 
 **4.1 Abonelik ve ödeme**
 
-Bazı özellikler premium abonelik gerektirir. Satın alma, ödeme, yenileme, iptal ve iade işlemleri Google Play veya Apple App Store tarafından, kendi şartları ve iade kuralları çerçevesinde yürütülür. Aboneliğinizi istediğiniz zaman mağaza hesap ayarlarınızdan iptal edebilirsiniz; erişiminiz ödenmiş dönemin sonuna kadar devam eder. Denstrument AI kart bilgilerinizi işlemez ve saklamaz.
+Bazı özellikler premium abonelik gerektirir. Satın alma, ödeme, yenileme, iptal ve iade işlemleri Google Play veya Apple App Store tarafından, kendi şartları ve iade kuralları çerçevesinde yürütülür. Aboneliğinizi istediğiniz zaman mağaza hesap ayarlarınızdan iptal edebilirsiniz; erişiminiz ödenmiş dönemin sonuna kadar devam eder. Denstrument AI kart bilgilerinizi işlemez ve saklamaz. Bu durum, tüketici mevzuatından doğan haklarınızı sınırlamaz.
 
 **Cayma hakkı.** Premium abonelik, satın almayı onayladığınızda hemen kullanıma açılan ve elektronik ortamda anında ifa edilen bir hizmettir. Bu nedenle Mesafeli Sözleşmeler Yönetmeliği'nin 15. maddesinin birinci fıkrasının (ğ) bendi uyarınca cayma hakkınız bulunmaz. Bu durum, mağazanın kendi iade kurallarına göre iade talep etmenize engel değildir.
 
