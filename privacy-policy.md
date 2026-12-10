@@ -1,6 +1,6 @@
 # Denstrument AI – Privacy Policy
 
-Last updated: 8 December 2026
+Last updated: 10 December 2026
 
 Denstrument AI (“Denstrument”, “we”, “our”, or “us”) respects your privacy and is committed to protecting your information. This Privacy Policy explains how Denstrument AI handles information when you use our mobile application and related services. Denstrument AI was previously named Dentiscope AI.
 
@@ -71,7 +71,7 @@ Payment transactions are processed by the respective platform providers. Denstru
 
 Subscription status is managed through RevenueCat, which receives purchase and subscription information from the app stores together with an anonymous app user identifier, so that premium access can be verified, restored and kept up to date. This identifier does not include your name or contact details.
 
-Our server also uses this anonymous identifier to check your subscription with RevenueCat before it sends premium content or processes a scan. If RevenueCat cannot be reached for a short time, a subscription confirmed within the previous 24 hours is accepted, so that a brief outage does not interrupt access.
+Our server also uses this anonymous identifier to check your subscription with RevenueCat before it sends premium content. Scans do not use this identifier. If RevenueCat cannot be reached for a short time, a subscription confirmed within the previous 24 hours is accepted, so that a brief outage does not interrupt access.
 
 **Terms confirmation (from app version 1.3.0).** Before a purchase, the app asks you to confirm the Terms of Use, including the Premium section. The version of the Terms and the time of your confirmation are stored as attributes of your anonymous subscription record at RevenueCat, so that we can show which Terms applied to your subscription.
 
