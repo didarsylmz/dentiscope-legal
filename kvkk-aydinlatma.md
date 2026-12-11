@@ -1,6 +1,6 @@
 # Denstrument AI – KVKK Aydınlatma Metni
 
-Son güncelleme: 8 Aralık 2026
+Son güncelleme: 11 Aralık 2026
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Denstrument AI mobil uygulamasını kullanırken kişisel verilerinizin nasıl işlendiği konusunda sizi bilgilendirmek için hazırlanmıştır. Denstrument AI'ın önceki adı Dentiscope AI'dır.
 
@@ -15,7 +15,7 @@ Uygulamayı kullanmak için hesap açmanız gerekmez. Adınızı, e-posta adresi
 
 İşlenen sınırlı veriler şunlardır:
 
-• **Tarama fotoğrafı:** Taradığınız alet fotoğrafı, tanıma için şifreli bağlantıyla sunucumuza gönderilir ve işlem biter bitmez silinir. Saklanmaz, yapay zekâ eğitiminde kullanılmaz. Fotoğrafta, cihazınızın ayarlarına bağlı olarak çekildiği yer gibi bilgiler bulunabilir; bu bilgileri kullanmayız ve fotoğrafla birlikte silinir.  
+• **Tarama fotoğrafı:** Taradığınız alet fotoğrafı, tanıma için şifreli bağlantıyla sunucumuza gönderilir. Fotoğraf, sunucumuzda geçici bir dosyaya yazılır ve işlem bitince silinir. Nadir bir arıza durumunda bu geçici dosya, sunucu yeniden başlatıldığında silinir. Fotoğraflar saklanmaz ve yapay zekâ eğitiminde kullanılmaz. Fotoğrafta, cihazınızın ayarlarına bağlı olarak çekildiği yer gibi bilgiler bulunabilir; bu bilgileri kullanmayız ve fotoğrafla birlikte silinir. Çektiğiniz veya seçtiğiniz fotoğrafın geçici bir kopyası telefonunuzda uygulamanın geçici dosyalarında (önbellek) kalabilir; bu kopya uygulama silindiğinde ya da telefonunuz bu dosyaları temizlediğinde silinir.  
 • **İşlem güvenliği verileri:** IP adresiniz, kötüye kullanımı önlemek amacıyla yalnızca sunucu belleğinde, istek sayısını sınırlamak için kullanılır ve sunucu uygulamamız tarafından kaydedilmez. Cihazın ve uygulamanın gerçek olduğunu doğrulamak için cihaz ve uygulama bilgileri (Firebase App Check, Google Play Integrity, Apple App Attest) işlenir.  
 • **Abonelik verileri:** Premium satın alımlarınız mağaza (App Store, Google Play) tarafından işlenir. Abonelik durumunuz, adınızı veya iletişim bilgilerinizi içermeyen anonim bir uygulama kullanıcı kimliğiyle RevenueCat üzerinden doğrulanır. Kart bilgilerinizi biz görmeyiz.  
 • **Premium içerik istekleri (uygulamanın 1.3.0 sürümünden itibaren):** Premium içerik açtığınızda, aboneliğinizin RevenueCat üzerinden doğrulanabilmesi için anonim uygulama kullanıcı kimliğiniz sunucumuza gönderilir. Sunucumuz bu kimliği kayıtlara yazmaz; yalnızca içerik türünü ve isteğin sonucunu kaydeder. Günlük sınırı uygulamak için istek sayıları, kimliğin tuzlanmış ve geri döndürülemez bir özeti (hash) altında yalnızca bellekte tutulur ve her gün sıfırlanır. Olağan dışı miktarda içerik indiren, günlük sınıra ulaşan veya askıya alınan hesaplar için kayıtlara bu özetin yalnızca kısa bir parçası yazılır.  
@@ -57,7 +57,7 @@ Veriler, uygulamayı kullanmanız sırasında uygulama, sunucumuz ve yukarıdaki
 
 ## 7. Saklama süresi
 
-Tarama fotoğrafları işlem biter bitmez silinir. Günlük premium istek sayıları yalnızca bellekte tutulur ve her gün sıfırlanır. Cihazınızdaki şifreli premium içerik en geç 30 gün sonra veya aboneliğiniz bittiğinde silinir. Kullanım Şartları onay kaydı (1.3.0 sürümünden itibaren), RevenueCat'teki anonim abonelik kaydınız var olduğu sürece saklanır. Diğer veriler, ilgili hizmet sağlayıcının kendi saklama süreleri boyunca ve amaç için gerekli olduğu sürece saklanır. Cihazınızdaki veriler uygulamayı silmenizle birlikte silinir.
+Tarama fotoğrafları işlem bitince sunucumuzdan silinir; nadir bir arıza durumunda geçici dosya, sunucu yeniden başlatıldığında silinir. Telefonunuzdaki geçici kopya, uygulama silindiğinde ya da telefonunuz geçici dosyaları temizlediğinde silinir. Günlük premium istek sayıları yalnızca bellekte tutulur ve her gün sıfırlanır. Cihazınızdaki şifreli premium içerik en geç 30 gün sonra veya aboneliğiniz bittiğinde silinir. Kullanım Şartları onay kaydı (1.3.0 sürümünden itibaren), RevenueCat'teki anonim abonelik kaydınız var olduğu sürece saklanır. Diğer veriler, ilgili hizmet sağlayıcının kendi saklama süreleri boyunca ve amaç için gerekli olduğu sürece saklanır. Cihazınızdaki veriler uygulamayı silmenizle birlikte silinir.
 
 ## 8. KVKK'nın 11. maddesi kapsamındaki haklarınız
 

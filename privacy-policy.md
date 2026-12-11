@@ -1,6 +1,6 @@
 # Denstrument AI – Privacy Policy
 
-Last updated: 10 December 2026
+Last updated: 11 December 2026
 
 Denstrument AI (“Denstrument”, “we”, “our”, or “us”) respects your privacy and is committed to protecting your information. This Privacy Policy explains how Denstrument AI handles information when you use our mobile application and related services. Denstrument AI was previously named Dentiscope AI.
 
@@ -26,8 +26,9 @@ When you use the scan feature, the photo you take or select is reduced in size o
 
 • Scan images are not used to identify users.  
 • Depending on your device settings, a photo can contain information such as where it was taken. We do not use this information, and it is deleted together with the image.  
-• Scan images are processed temporarily and deleted immediately after processing. They are not permanently stored on our servers.  
-• Scan images are not used for dataset collection or machine learning training.
+• The photo is written to a temporary file on our server for recognition and deleted when processing ends. In the rare case of a server fault, the temporary file is deleted when the server restarts. Scan images are not stored on our servers.  
+• Scan images are not used for dataset collection or machine learning training.  
+• A temporary copy of the photo you take or pick may remain in the app's temporary files (cache) on your phone until the app is removed or your phone clears these files.
 
 If we ever introduce an optional feature that uses images to improve the service, it will only work with your explicit consent and this policy will be updated before it is introduced.
 
@@ -177,7 +178,7 @@ If you believe that a child has provided personal information through the applic
 
 Denstrument AI is designed to minimize data retention.
 
-• Scan images submitted for AI recognition are processed temporarily and are deleted immediately after processing. They are not permanently stored on our servers.  
+• Scan images submitted for AI recognition are deleted from our server when processing ends. In the rare case of a server fault, the temporary file is deleted when the server restarts. A temporary copy on your phone is deleted when the app is removed or your phone clears its temporary files.  
 • Server and network logs are kept only for a limited period, as described in Section 4. Daily premium request counts are kept in memory and cleared every day.  
 • Premium content stored on your device is deleted after 30 days at the latest, or when your subscription ends.  
 • From app version 1.3.0, your Terms confirmation is kept with your anonymous subscription record at RevenueCat for as long as that record exists.  
@@ -193,7 +194,7 @@ Because Denstrument AI does not require users to create an account, we maintain 
 
 We will review and process legitimate deletion requests within a reasonable period in accordance with applicable laws.
 
-Scan images are deleted immediately after processing. Therefore, no deletion request is required for scan images.
+Scan images are not stored on our servers (see Section 15). Therefore, no deletion request is required for scan images.
 
 ## 17. Changes to This Policy
 
