@@ -16,7 +16,7 @@ Uygulamayı kullanmak için hesap açmanız gerekmez. Adınızı, e-posta adresi
 İşlenen sınırlı veriler şunlardır:
 
 • **Tarama fotoğrafı:** Taradığınız alet fotoğrafı, tanıma için şifreli bağlantıyla sunucumuza gönderilir. Fotoğraf, sunucumuzda geçici bir dosyaya yazılır ve işlem bitince silinir. Nadir bir arıza durumunda bu geçici dosya, sunucu yeniden başlatıldığında silinir. Fotoğraflar saklanmaz ve yapay zekâ eğitiminde kullanılmaz. Fotoğrafta, cihazınızın ayarlarına bağlı olarak çekildiği yer gibi bilgiler bulunabilir; bu bilgileri kullanmayız ve fotoğrafla birlikte silinir. Çektiğiniz veya seçtiğiniz fotoğrafın geçici bir kopyası telefonunuzda uygulamanın geçici dosyalarında (önbellek) kalabilir; bu kopya uygulama silindiğinde ya da telefonunuz bu dosyaları temizlediğinde silinir.  
-• **İşlem güvenliği verileri:** IP adresiniz, kötüye kullanımı önlemek amacıyla yalnızca sunucu belleğinde, istek sayısını sınırlamak için kullanılır ve sunucu uygulamamız tarafından kaydedilmez. Cihazın ve uygulamanın gerçek olduğunu doğrulamak için cihaz ve uygulama bilgileri (Firebase App Check, Google Play Integrity, Apple App Attest) işlenir.  
+• **İşlem güvenliği verileri:** IP adresiniz, kötüye kullanımı önlemek amacıyla yalnızca sunucu belleğinde, istek sayısını sınırlamak için kullanılır ve sunucu uygulamamız tarafından kaydedilmez. Sunucu kayıtlarımızda IP adresiniz değil, barındırma sağlayıcısının kendi iç ağ adresi görünür. Sunucumuza giden trafik Cloudflare'in ağından geçtiği için IP adresiniz, hizmeti işletmek ve korumak amacıyla Render ve Cloudflare tarafından kendi politikalarına göre işlenebilir. Cihazın ve uygulamanın gerçek olduğunu doğrulamak için cihaz ve uygulama bilgileri (Firebase App Check, Google Play Integrity, Apple App Attest) işlenir.  
 • **Abonelik verileri:** Premium satın alımlarınız mağaza (App Store, Google Play) tarafından işlenir. Abonelik durumunuz, adınızı veya iletişim bilgilerinizi içermeyen anonim bir uygulama kullanıcı kimliğiyle RevenueCat üzerinden doğrulanır. Kart bilgilerinizi biz görmeyiz.  
 • **Premium içerik istekleri (uygulamanın 1.3.0 sürümünden itibaren):** Premium içerik açtığınızda, aboneliğinizin RevenueCat üzerinden doğrulanabilmesi için anonim uygulama kullanıcı kimliğiniz sunucumuza gönderilir. Sunucumuz bu kimliği kayıtlara yazmaz; yalnızca içerik türünü ve isteğin sonucunu kaydeder. Günlük sınırı uygulamak için istek sayıları, kimliğin tuzlanmış ve geri döndürülemez bir özeti (hash) altında yalnızca bellekte tutulur ve her gün sıfırlanır. Olağan dışı miktarda içerik indiren, günlük sınıra ulaşan veya askıya alınan hesaplar için kayıtlara bu özetin yalnızca kısa bir parçası yazılır.  
 • **Kullanım Şartları onayı (uygulamanın 1.3.0 sürümünden itibaren):** Satın almadan önce Kullanım Şartları'nı (Premium bölümü dahil) onaylamanız istenir. Onayladığınız şartların sürümü ve onay zamanı, anonim abonelik kaydınıza RevenueCat'te özellik olarak eklenir.  
@@ -44,10 +44,11 @@ Kullanım verisi ölçümü için uygulamanın ilk açılışında bir kez iznin
 
 Hizmeti sunabilmek için aşağıdaki hizmet sağlayıcılarla, yalnızca ilgili amaç için gereken ölçüde veri paylaşılır:
 
-• Google LLC (Firebase Analytics, Firebase Crashlytics, Firebase App Check, Google Play): ölçüm, hata raporu, uygulama doğrulama ve satın alma.  
+• Google LLC (Firebase Analytics, Firebase Crashlytics, Firebase App Check, Google Play, Gmail): ölçüm, hata raporu, uygulama doğrulama, satın alma ve e-posta (Gmail) ile destek yazışmaları.  
 • Apple Inc. (App Store, App Attest): uygulama doğrulama ve satın alma.  
 • RevenueCat, Inc.: abonelik durumunun doğrulanması ve Kullanım Şartları onay kaydının saklanması.  
-• Render Services, Inc.: tanıma ve premium içerik sunucusunun barındırılması.
+• Render Services, Inc. ve altyapı sağlayıcısı Cloudflare, Inc.: tanıma ve premium içerik sunucusunun barındırılması. Sunucumuza giden tüm trafik (tarama fotoğrafı, IP adresi ve premium isteklerindeki anonim kimlik dahil) Cloudflare'in ağı üzerinden iletilir.  
+• GitHub, Inc.: bu yasal metinlerin yayımlandığı web sayfalarının barındırılması (sayfayı ziyaret edenlerin IP adresi).
 
 Bu sağlayıcıların sunucuları Türkiye dışında (ağırlıklı olarak ABD ve Avrupa'da) bulunabilir. Bu nedenle verileriniz yurt dışına aktarılabilir. Bu aktarımlar KVKK'nın 9. maddesi kapsamındadır. Aktarımlarda dayanılan güvenceler hakkında bilgi almak için bize yazabilirsiniz.
 
@@ -57,7 +58,15 @@ Veriler, uygulamayı kullanmanız sırasında uygulama, sunucumuz ve yukarıdaki
 
 ## 7. Saklama süresi
 
-Tarama fotoğrafları işlem bitince sunucumuzdan silinir; nadir bir arıza durumunda geçici dosya, sunucu yeniden başlatıldığında silinir. Telefonunuzdaki geçici kopya, uygulama silindiğinde ya da telefonunuz geçici dosyaları temizlediğinde silinir. Günlük premium istek sayıları yalnızca bellekte tutulur ve her gün sıfırlanır. Cihazınızdaki şifreli premium içerik en geç 30 gün sonra veya aboneliğiniz bittiğinde silinir. Kullanım Şartları onay kaydı (1.3.0 sürümünden itibaren), RevenueCat'teki anonim abonelik kaydınız var olduğu sürece saklanır. Diğer veriler, ilgili hizmet sağlayıcının kendi saklama süreleri boyunca ve amaç için gerekli olduğu sürece saklanır. Cihazınızdaki veriler uygulamayı silmenizle birlikte silinir.
+Tarama fotoğrafları işlem bitince sunucumuzdan silinir; nadir bir arıza durumunda geçici dosya, sunucu yeniden başlatıldığında silinir. Telefonunuzdaki geçici kopya, uygulama silindiğinde ya da telefonunuz geçici dosyaları temizlediğinde silinir. Günlük premium istek sayıları yalnızca bellekte tutulur ve her gün sıfırlanır. Cihazınızdaki şifreli premium içerik en geç 30 gün sonra veya aboneliğiniz bittiğinde silinir. Kullanım Şartları onay kaydı (1.3.0 sürümünden itibaren), RevenueCat'teki anonim abonelik kaydınız var olduğu sürece saklanır. Cihazınızdaki veriler uygulamayı silmenizle birlikte silinir.
+
+Diğer veriler için süreler şunlardır:
+
+• **Sunucu kayıtları (Render):** Render'ın planımız için yayımladığı süreye göre 7 gün.  
+• **Kullanım verileri (Firebase Analytics, yalnızca izin verirseniz):** Olay verileri 2 ay; kullanıcı düzeyindeki veriler son etkinliğinizden itibaren 2 ay (Analytics ayarımız).  
+• **Hata raporları (Firebase Crashlytics):** Google'ın yayımladığı süreye göre 90 gün; ardından Google'ın silme süreci başlar.  
+• **Destek yazışmaları:** Talebiniz sonuçlandıktan sonra 2 yıl saklanır ve her yıl Ocak ayında yapılan temizlikte silinir.  
+• **Mağazalar, RevenueCat ve Cloudflare'in kendi kayıtları:** Her sağlayıcının kendi gizlilik politikasında yayımladığı sürelere göre saklanır.
 
 ## 8. KVKK'nın 11. maddesi kapsamındaki haklarınız
 

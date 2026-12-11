@@ -40,13 +40,13 @@ These services confirm that requests come from a genuine copy of the app running
 
 ## 4. Server and Network Logs
 
-When the app communicates with our server (for example to analyze a scan or to check whether an app update is required), our server application does not write your IP address to its logs. Its logs contain only technical events such as the time of a request, whether the app integrity check passed and whether the request succeeded.
+When the app communicates with our server (for example to analyze a scan or to check whether an app update is required), our server application does not write your IP address to its logs; the server logs show only an internal address of the hosting provider's network, not yours. Its logs contain only technical events such as the time of a request, whether the app integrity check passed and whether the request succeeded.
 
 Your IP address is used in memory only, to limit the number of requests per network address and protect the service against abuse. It is not stored by our server application.
 
 **Premium content requests (from app version 1.3.0).** When a subscriber opens premium content, the app sends our server the anonymous app user identifier (see Section 6) so that the subscription can be checked. Our server does not write this identifier to its logs; it logs only the type of content and whether the request succeeded. To enforce the daily limit, it counts requests in memory under a salted, one-way hash of the identifier, and these counts are cleared every day. If an account downloads an unusually large amount of premium content, reaches the daily limit or is suspended, the log records only a short part of that hash, so that bulk copying can be detected.
 
-Our hosting provider’s infrastructure may process standard technical request information, including IP addresses, as part of operating and protecting the service. This is kept only for a limited period in accordance with the hosting provider’s log retention.
+Our hosting provider Render, and Cloudflare, whose network carries all traffic to our server, may process standard technical request information, including IP addresses, as part of operating and protecting the service. Render states that it keeps service logs for 7 days on our plan. Cloudflare keeps its own records under its own privacy policy.
 
 ## 5. Local Device Storage
 
@@ -105,10 +105,11 @@ This data does not include your name, e-mail address or precise location. Google
 
 We rely on the following service providers to operate Denstrument AI. Each processes information only as needed to provide its service and under its own privacy policy:
 
-• Google (Firebase Analytics, Firebase Crashlytics, Firebase App Check, Google Play)  
+• Google (Firebase Analytics, Firebase Crashlytics, Firebase App Check, Google Play, and Gmail for support e-mails)  
 • Apple (App Store, App Attest)  
 • RevenueCat (subscription management)  
-• Render (hosting of our recognition server)
+• Render (hosting of our recognition and premium content server) and Cloudflare (Render's network provider; all traffic to our server, including scan photos, IP addresses and the anonymous identifier in premium requests, passes through Cloudflare's network)  
+• GitHub (hosting of the web pages where these legal documents are published; visitors' IP addresses)
 
 These providers may process information in countries other than your own.
 
@@ -179,11 +180,14 @@ If you believe that a child has provided personal information through the applic
 Denstrument AI is designed to minimize data retention.
 
 • Scan images submitted for AI recognition are deleted from our server when processing ends. In the rare case of a server fault, the temporary file is deleted when the server restarts. A temporary copy on your phone is deleted when the app is removed or your phone clears its temporary files.  
-• Server and network logs are kept only for a limited period, as described in Section 4. Daily premium request counts are kept in memory and cleared every day.  
+• Server logs at Render are kept for 7 days, Render's published period for our plan (see Section 4). Daily premium request counts are kept in memory and cleared every day.  
 • Premium content stored on your device is deleted after 30 days at the latest, or when your subscription ends.  
 • From app version 1.3.0, your Terms confirmation is kept with your anonymous subscription record at RevenueCat for as long as that record exists.  
 • Scan history, favorites, cached premium status, usage counters and application preferences are stored locally on your device.  
-• Analytics, crash reporting and subscription information may be retained by our service providers only for as long as necessary to provide their services, in accordance with their own privacy policies.
+• Analytics (only with your consent): event data is kept for 2 months, and user-level data for 2 months after your last activity (our Analytics setting).  
+• Crash reports: Google states that Crashlytics keeps crash data for 90 days before it starts removing it.  
+• Support e-mails are kept for 2 years after your request is resolved and deleted in a cleanup we do every January.  
+• Purchase and subscription records at the app stores and RevenueCat, and Cloudflare's own network records, are kept under each provider's published privacy policy.
 
 ## 16. Data Deletion
 
