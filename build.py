@@ -19,6 +19,8 @@ PAGES = {
     "terms-of-use.md": "en",
     "kvkk-aydinlatma.md": "tr",
     "kullanim-sartlari.md": "tr",
+    "politica-de-privacidad.md": "es",
+    "terminos-de-uso.md": "es",
 }
 
 STYLE = """
